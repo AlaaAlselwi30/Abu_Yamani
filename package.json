@@ -2,9 +2,9 @@
   "name": "xhunter-server",
   "version": "1.0.0",
   "description": "backbone for xhunter app",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
-    "start": "nodemon server.js"
+    "start": "node server.js"
   },
   "keywords": [
     "xhunter-server"
